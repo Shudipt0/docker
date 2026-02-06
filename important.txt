@@ -1,4 +1,5 @@
 docker compose up
 docker ps
-entering mysql-docker exec -it my-mysql bash
-and mysql -u root -p -h 127.0.0.1
+docker exec -it my-mysql bash
+mysql -u root -p -h 127.0.0.1
+mysqldump -u root -p -h 127.0.0.1 my_agency --skip-column-statistics > db.sql;
